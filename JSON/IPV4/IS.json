@@ -553,6 +553,12 @@
   },
   {
     "Country": "IS",
+    "IP": "185.57.92.0",
+    "PrefixLength": "22",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "IS",
     "IP": "185.62.60.0",
     "PrefixLength": "22",
     "Version": "ipv4"
@@ -627,6 +633,12 @@
     "Country": "IS",
     "IP": "185.112.204.0",
     "PrefixLength": "22",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "IS",
+    "IP": "185.117.14.0",
+    "PrefixLength": "23",
     "Version": "ipv4"
   },
   {

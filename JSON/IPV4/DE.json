@@ -23114,7 +23114,13 @@
   {
     "Country": "DE",
     "IP": "145.225.0.0",
-    "PrefixLength": "16",
+    "PrefixLength": "18",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "DE",
+    "IP": "145.225.128.0",
+    "PrefixLength": "17",
     "Version": "ipv4"
   },
   {
@@ -36068,12 +36074,6 @@
   {
     "Country": "DE",
     "IP": "185.213.148.0",
-    "PrefixLength": "22",
-    "Version": "ipv4"
-  },
-  {
-    "Country": "DE",
-    "IP": "185.213.236.0",
     "PrefixLength": "22",
     "Version": "ipv4"
   },
