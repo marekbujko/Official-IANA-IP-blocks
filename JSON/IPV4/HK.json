@@ -217,6 +217,12 @@
   },
   {
     "Country": "HK",
+    "IP": "23.168.116.0",
+    "PrefixLength": "24",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "HK",
     "IP": "23.226.0.0",
     "PrefixLength": "20",
     "Version": "ipv4"
@@ -12187,6 +12193,18 @@
   },
   {
     "Country": "HK",
+    "IP": "141.229.208.0",
+    "PrefixLength": "23",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "HK",
+    "IP": "141.229.218.0",
+    "PrefixLength": "23",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "HK",
     "IP": "143.89.0.0",
     "PrefixLength": "16",
     "Version": "ipv4"
@@ -12727,7 +12745,7 @@
   },
   {
     "Country": "HK",
-    "IP": "159.200.64.0",
+    "IP": "159.200.68.0",
     "PrefixLength": "20",
     "Version": "ipv4"
   },

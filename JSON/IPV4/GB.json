@@ -2971,6 +2971,12 @@
   },
   {
     "Country": "GB",
+    "IP": "45.62.56.0",
+    "PrefixLength": "21",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "GB",
     "IP": "45.65.44.0",
     "PrefixLength": "22",
     "Version": "ipv4"
@@ -3668,6 +3674,12 @@
   {
     "Country": "GB",
     "IP": "45.134.228.0",
+    "PrefixLength": "22",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "GB",
+    "IP": "45.136.40.0",
     "PrefixLength": "22",
     "Version": "ipv4"
   },
@@ -7563,12 +7575,6 @@
     "Country": "GB",
     "IP": "77.91.248.0",
     "PrefixLength": "21",
-    "Version": "ipv4"
-  },
-  {
-    "Country": "GB",
-    "IP": "77.92.64.0",
-    "PrefixLength": "19",
     "Version": "ipv4"
   },
   {
@@ -14227,8 +14233,14 @@
   },
   {
     "Country": "GB",
-    "IP": "89.213.136.0",
-    "PrefixLength": "21",
+    "IP": "89.213.138.0",
+    "PrefixLength": "23",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "GB",
+    "IP": "89.213.140.0",
+    "PrefixLength": "22",
     "Version": "ipv4"
   },
   {
@@ -16190,6 +16202,12 @@
   {
     "Country": "GB",
     "IP": "91.217.191.0",
+    "PrefixLength": "24",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "GB",
+    "IP": "91.217.207.0",
     "PrefixLength": "24",
     "Version": "ipv4"
   },
@@ -21337,6 +21355,12 @@
   },
   {
     "Country": "GB",
+    "IP": "132.243.32.0",
+    "PrefixLength": "21",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "GB",
     "IP": "132.243.160.0",
     "PrefixLength": "20",
     "Version": "ipv4"
@@ -21872,7 +21896,7 @@
   {
     "Country": "GB",
     "IP": "136.148.164.0",
-    "PrefixLength": "21",
+    "PrefixLength": "22",
     "Version": "ipv4"
   },
   {
@@ -23329,8 +23353,8 @@
   },
   {
     "Country": "GB",
-    "IP": "149.170.152.0",
-    "PrefixLength": "19",
+    "IP": "149.170.160.0",
+    "PrefixLength": "20",
     "Version": "ipv4"
   },
   {
@@ -23354,7 +23378,13 @@
   {
     "Country": "GB",
     "IP": "149.170.230.0",
-    "PrefixLength": "19",
+    "PrefixLength": "23",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "GB",
+    "IP": "149.170.240.0",
+    "PrefixLength": "20",
     "Version": "ipv4"
   },
   {
@@ -23833,6 +23863,12 @@
   },
   {
     "Country": "GB",
+    "IP": "153.79.0.0",
+    "PrefixLength": "21",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "GB",
     "IP": "153.79.168.0",
     "PrefixLength": "21",
     "Version": "ipv4"
@@ -24153,6 +24189,12 @@
     "Country": "GB",
     "IP": "157.173.40.0",
     "PrefixLength": "19",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "GB",
+    "IP": "157.173.66.0",
+    "PrefixLength": "23",
     "Version": "ipv4"
   },
   {
@@ -50223,6 +50265,12 @@
     "Country": "GB",
     "IP": "201.7.32.0",
     "PrefixLength": "19",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "GB",
+    "IP": "201.8.40.0",
+    "PrefixLength": "21",
     "Version": "ipv4"
   },
   {

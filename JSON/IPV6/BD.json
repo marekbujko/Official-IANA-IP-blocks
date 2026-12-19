@@ -67,6 +67,12 @@
   },
   {
     "Country": "BD",
+    "IP": "2001:df0:ba0::",
+    "PrefixLength": "48",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "BD",
     "IP": "2001:df0:c40::",
     "PrefixLength": "48",
     "Version": "ipv6"
@@ -4592,12 +4598,6 @@
   {
     "Country": "BD",
     "IP": "2001:df6:4440::",
-    "PrefixLength": "48",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "BD",
-    "IP": "2001:df6:4480::",
     "PrefixLength": "48",
     "Version": "ipv6"
   },

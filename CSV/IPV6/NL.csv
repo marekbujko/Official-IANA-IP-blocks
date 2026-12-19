@@ -640,7 +640,6 @@ NL,2a02:5aa0::,32,ipv6
 NL,2a02:5ec0::,32,ipv6
 NL,2a02:6460::,32,ipv6
 NL,2a02:6a60::,32,ipv6
-NL,2a02:7220::,32,ipv6
 NL,2a02:7820::,32,ipv6
 NL,2a02:7840::,29,ipv6
 NL,2a02:7c20::,32,ipv6
@@ -1457,7 +1456,6 @@ NL,2a0f:8cc0::,32,ipv6
 NL,2a0f:8f80::,29,ipv6
 NL,2a0f:91c0::,32,ipv6
 NL,2a0f:9200::,29,ipv6
-NL,2a0f:a300::,29,ipv6
 NL,2a0f:ae40::,32,ipv6
 NL,2a0f:b580::,29,ipv6
 NL,2a0f:b680::,32,ipv6

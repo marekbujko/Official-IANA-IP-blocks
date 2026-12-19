@@ -3151,6 +3151,18 @@
   },
   {
     "Country": "HK",
+    "IP": "2402:88e0::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "HK",
+    "IP": "2402:89a0::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "HK",
     "IP": "2402:8a40::",
     "PrefixLength": "32",
     "Version": "ipv6"
@@ -4543,6 +4555,12 @@
   },
   {
     "Country": "HK",
+    "IP": "2602:f24e::",
+    "PrefixLength": "40",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "HK",
     "IP": "2602:f5f1::",
     "PrefixLength": "40",
     "Version": "ipv6"
@@ -4676,6 +4694,12 @@
   {
     "Country": "HK",
     "IP": "2a0b:9900::",
+    "PrefixLength": "29",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "HK",
+    "IP": "2a0b:cd40::",
     "PrefixLength": "29",
     "Version": "ipv6"
   },

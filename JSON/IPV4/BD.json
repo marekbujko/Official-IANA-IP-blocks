@@ -3332,7 +3332,7 @@
   {
     "Country": "BD",
     "IP": "103.102.216.0",
-    "PrefixLength": "22",
+    "PrefixLength": "23",
     "Version": "ipv4"
   },
   {
@@ -9625,12 +9625,6 @@
   },
   {
     "Country": "BD",
-    "IP": "103.219.232.0",
-    "PrefixLength": "23",
-    "Version": "ipv4"
-  },
-  {
-    "Country": "BD",
     "IP": "103.220.204.0",
     "PrefixLength": "22",
     "Version": "ipv4"
@@ -11150,6 +11144,12 @@
   {
     "Country": "BD",
     "IP": "141.229.202.0",
+    "PrefixLength": "23",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "BD",
+    "IP": "141.229.210.0",
     "PrefixLength": "23",
     "Version": "ipv4"
   },
@@ -13316,6 +13316,12 @@
   {
     "Country": "BD",
     "IP": "192.152.197.0",
+    "PrefixLength": "24",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "BD",
+    "IP": "192.160.155.0",
     "PrefixLength": "24",
     "Version": "ipv4"
   },
